@@ -1,0 +1,15 @@
+local.properties
+.gradle/
+.idea/
+build/
+**/build/
+*.jks
+*.keystore
+.env
+bot/*.db
+bot/*token*
+bot/accounts*.txt
+bot/accounts*.json
+bot/acc*.txt
+bot/account_*.json
+bot/account_*.txt

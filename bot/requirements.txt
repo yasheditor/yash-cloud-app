@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+psutil
+httpx
+google-play-scraper
+pycryptodome
+protobuf-decoder
+protobuf
+requests
+aiohttp
+urllib3
